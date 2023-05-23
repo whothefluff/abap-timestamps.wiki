@@ -1,4 +1,4 @@
-# Date factory
+# Overview
 
 The `ZIF_DATE_FACTORY` interface provides a set of methods for creating date objects in different contexts and based on different inputs. This interface is part of the ABAP Timestamps library.
 
