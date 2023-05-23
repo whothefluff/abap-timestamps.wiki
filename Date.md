@@ -1,6 +1,4 @@
-# Date 
-
-## Overview
+# Overview
 
 The `zif_date` is a public interface that provides a series of methods for working with date values. This interface uses an internal type `t_value` of type `xsddate_d` for date representation.
 
